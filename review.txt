@@ -1,0 +1,9 @@
+roles_required.py
+api testing of admin apis
+1. GET /admin/dashboard
+2. POST /admin/treks
+3. GET /admin/treks
+4. POST /admin/staff
+5. GET /admin/staff
+6. POST /admin/assign-staff
+7. GET /admin/users
